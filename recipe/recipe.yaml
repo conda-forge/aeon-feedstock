@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: aeon
-  version: "1.6.0"
+  version: "1.7.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/aeon-${{ version }}.tar.gz
-  sha256: 4bc3d9ee64caf4befdf98371997052c294502ea8ad117cc8a6df6045081af381
+  sha256: 9d5cdfc39dee3a903d9ce216c9eadb28e65b8dc24e965937bf372c78cb0ca5e1
 
 build:
   number: 0
